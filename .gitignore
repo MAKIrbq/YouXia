@@ -1,0 +1,15 @@
+/build/
+/dist/
+/.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.zip
+*.log
+library-*.xml*
+*.bak
+*.new
+fixture*/
+detected.txt
+ok.txt
